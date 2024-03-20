@@ -17,3 +17,17 @@ Rolling Deals es más que una simple tienda en línea; es un ecosistema vibrante
 3. Seguridad y transparencia garantizadas gracias a nuestro sistema de valoraciones y comentarios.
 4. Comunidad activa de entusiastas con los que compartir pasiones e intereses en Rolling Deals.
 
+# Actores principales:
+
+1. Usuarios:
+   - Son los individuos que utilizan la plataforma Rolling Deals para comprar, vender o participar en subastas de carritos Hot Wheels.
+   - Pueden ser coleccionistas de carritos Hot Wheels, vendedores que desean comercializar sus productos, o cualquier persona interesada en participar en la comunidad de Rolling Deals.
+
+2. Administradores del Sitio:
+   - Son los responsables de administrar y mantener la plataforma Rolling Deals.
+   - Tienen acceso privilegiado para gestionar usuarios, moderar contenido, resolver disputas y realizar otras tareas administrativas necesarias para el funcionamiento del sitio.
+
+3. Desarrolladores:
+   - Son los profesionales encargados del desarrollo, mantenimiento y mejora continua de la plataforma Rolling Deals.
+   - Trabajan en la implementación de nuevas características, la solución de problemas técnicos y la optimización del rendimiento del sitio.
+
