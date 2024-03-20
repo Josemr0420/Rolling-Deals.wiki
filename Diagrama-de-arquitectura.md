@@ -1,3 +1,4 @@
 
-![image](https://github.com/Josemr0420/Rolling-Deals/assets/82609853/8615c561-1f49-44e9-9d97-85775fd5d1bf)
+![Modelo Cliente-Servidor de Rolling Deals drawio](https://github.com/Josemr0420/Rolling-Deals/assets/83482674/bbaee09e-486a-4a9d-90cf-7ffcb767b732)
+
 
